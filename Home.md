@@ -1,4 +1,4 @@
-Bienvenu sur ce wiki ayant pour but d'expliquer la réalisation du code fourni dans ce repository.
+Bienvenue sur ce wiki ayant pour but d'expliquer la réalisation du code fourni dans ce repository.
 
 # Sommaire : 
 - Introduction sur les choix technologiques 
