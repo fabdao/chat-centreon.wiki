@@ -28,22 +28,33 @@ Une image vaut mieux que de grands discours...
 _**Il est nécessaire comme pré-requis d'avoir sur sa machine Nodejs et Git d'installés.**_
 
 ### Installation :
-1. - La 1ère étape consiste à cloner le repository :
+1 - La 1ère étape consiste à cloner le repository :
 
 - `git clone https://github.com/fabdao/chat-centreon.git`
 
-2. - Ensuite il faut se déplacer dans le dossier courant :
+2 - Ensuite il faut se déplacer dans le dossier courant :
 
 - `cd ./chat-centreon`
 
-3. - Et enfin pour finir, installer les dépendances :
+3 - Et enfin pour finir, installer les dépendances :
 
 - `npm install`
 
 ### Exécution :
-42. - Comme l'informatique est une science exacte, la commande suivante devrait exécuter le programme : 
+4.2 - Comme l'informatique est une science exacte, la commande suivante devrait exécuter le programme : 
 
 - `node index.js`
+
+[[https://github.com/fabdao/chat-centreon/blob/main/docs/chat.png|Capture écran chat]]
+
+Petit tips, durant l’initialisation du chat, des questions vous seront posées. Appuyer sur entrer en laissant le champ vide pour binder la valeur par défaut entre parenthèse.
+
+[[https://github.com/fabdao/chat-centreon/blob/main/docs/init.png|Capture écran initialisation]]
+
+# Explication de code :
+
+### Intrastructure :
+
 
 
 
