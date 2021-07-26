@@ -59,7 +59,36 @@ Une instance maison de couchDB, avec son interface graphique Fauxton, est dispon
 
 ### Intrastructure :
 
+- src : contient les sources du programmes
+- node_mobules : contient les dépendances & modules npm
+- logs : contient les logs des adresses ip utilisateurs ( non versionné )
+- docs : contient images pour illustrer ce wiki
+- users : contient les fichiers de la base de données locales ( non versionné )
+- messages : contient les fichiers de la base de données locales ( non versionné )
+- config : contient un fichier de configuration
 
+### Le code par fichier :
+
+- index.js : Le point d'entrée du code. La procédure suit un schéma simple. On instancie les supers objects puis on lance la fonction askConfig() qui gère la surchage de la configuration. Ensuite on procède à un appel asynchrone en pyramide avec le login, puis la mise à jour du flag 'connected' en BDD, puis on fetch les infos utilisateurs et les messages pour enfin hydrater les buffers d'affichage.
+
+- askConfig.js : Une fonction simple pour demander à l'utisateur s'il souhaite surchargé la configuration par default contenu dans le dossier ./config/backend.js.
+
+- logs.js : objet super simple pour les logs. L'inspiration n'était pas au rendez-vous sur le data mining à logger
+
+- display.js : Super objet pour la gestion de l'affichage via Blessed. Initialise les différents buffers et composant lié à l'affichage et aux inputs.
+
+- users.js & messages.js : Ces deux fichiers correspondent au coeur du programme avec la gestion via PouchDB de la synchronisation et des appels en BDD respectifs.
+
+Conclusion et feedback :
+
+Le codage d'un chat en ligne de commande en nodeJS, malgré l'apparente simplicité c'est montré plutôt challengeant. Néanmoins je suis confiant sur le choix des technos. Je recommande vivement l'utilisation de CouchDB et PouchDB pour la gestion du Backend. En terme de temps,
+j'ai consacré 3-4 heures par jours du mardi au vendredi puis une nocturne le dimanche avec un ration 60-40 entre veille et code. L'affichage notamment a été re-factorisé plusieurs fois pour finalement partir sur Blessed pour un rendu fonctionnel.
+
+L'énoncé étant plutôt ouvert, j'espère avoir fournies les fonctionnalités demandées bien que certains points était sujet à interprétation notamment l'observabilité et les logs.
+
+Dans l'attente de chatter prochainement avec vous. 
+
+Bien cordialement. 
 
 
 
