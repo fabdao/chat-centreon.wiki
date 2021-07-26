@@ -19,6 +19,8 @@ Pour le front, après avoir bataillé utilement avec des console.log(), Google m
 
 Infrastructure : 
 
+[[/docs/chat-centreon%20infra-small.png|Schéma infrastructure]]
+
 
    
 file:///home/spoinky/Pictures/chat-centreon%20infra.png
