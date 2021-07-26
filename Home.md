@@ -15,7 +15,7 @@ En effet le 1er reflex serait de partir sur du WebSocket pour faire du temps ré
 
 Et pourtant... Cela serait sans compter sur la technologie Apache CouchDB et son équivalant client javascript PouchDB. Grossièrement, couchdb est un backend no-sql embarquant des fonctionnalités http. Sa grande force repose essentiellement sur des mécanismes de réplication entre BDDs distantes et locales permettant ainsi une puissante gestion de la synchronisation. 
 
-Pour le front, après avoir bataillé utilement avec des console.log(), Google mon meilleur ami, m'a suggéré une bibliothèque nommée en toute circonstance... Blessed. Cette bibliothèque ( voir framework ) permettant une gestion fine et presque intuitive du stdr in/out console avec des tableaux scrollables, des listes sélectionnables, du multi-screen et même du curseur souris dans un terminal tty. Le tout configurable à souhait pour la couleur, typo, ect... Finalement c'est un peu surfait React et Angular.
+Pour le front, après avoir bataillé inutilement avec des console.log(), Google mon meilleur ami, m'a suggéré une bibliothèque nommée en toute circonstance... Blessed. Cette bibliothèque ( voir framework ) permettant une gestion fine et presque intuitive du stdr in/out console avec des tableaux scrollables, des listes sélectionnables, du multi-screen et même du curseur souris dans un terminal tty. Le tout configurable à souhait pour la couleur, typo, ect... Finalement c'est un peu surfait React et Angular.
 
 ## Infrastructure : 
 
@@ -47,9 +47,13 @@ _**Il est nécessaire comme pré-requis d'avoir sur sa machine Nodejs et Git d'i
 
 [[https://github.com/fabdao/chat-centreon/blob/main/docs/chat.png|Capture écran chat]]
 
-Petit tips, durant l’initialisation du chat, des questions vous seront posées. Appuyer sur entrer en laissant le champ vide pour binder la valeur par défaut entre parenthèse.
+Petite astuce, durant l’initialisation du chat, des questions vous seront posées. Appuyer sur entrer en laissant le champ vide pour binder la valeur par défaut entre parenthèse.
 
 [[https://github.com/fabdao/chat-centreon/blob/main/docs/init.png|Capture écran initialisation]]
+
+Une instance maison de couchDB, avec son interface graphique Fauxton, est disponible à l'adresse suivante : http://frozen-coffee.ddns.net:5984/_utils
+
+[[https://github.com/fabdao/chat-centreon/blob/main/docs/fauxton.png|Capture écran fauxton]]
 
 # Explication de code :
 
