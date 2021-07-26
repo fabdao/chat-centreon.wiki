@@ -15,7 +15,7 @@ En effet le 1er reflex serait de partir sur du WebSocket pour faire du temps ré
 
 Et pourtant... Cela serait sans compter sur la technologie Apache CouchDB et son équivalant client javascript PouchDB. Grossièrement, couchdb est un backend no-sql embarquant des fonctionnalités http. Sa grande force repose essentiellement sur des mécanismes de réplication entre BDDs distantes et locales permettant ainsi une puissante gestion de la synchronisation. 
 
-Pour le front, après avoir bataillé inutilement avec des console.log(), Google mon meilleur ami, m'a suggéré une bibliothèque nommée en toute circonstance... Blessed. Cette bibliothèque ( voir framework ) permettant une gestion fine et presque intuitive du stdr in/out console avec des tableaux scrollables, des listes sélectionnables, du multi-screen et même du curseur souris dans un terminal tty. Le tout configurable à souhait pour la couleur, typo, ect... Finalement c'est un peu surfait React et Angular.
+Pour le front, après avoir bataillé inutilement avec des console.log(), Google mon meilleur ami, m'a suggéré une bibliothèque nommée en toute circonstance... Blessed. Cette bibliothèque ( voir framework ) permet une gestion fine et presque intuitive du stdr in/out console avec des tableaux scrollables, des listes sélectionnables, du multi-screen et même du curseur souris dans un terminal tty. Le tout configurable à souhait pour la couleur, typo, ect... Finalement c'est un peu surfait React et Angular.
 
 ## Infrastructure : 
 
@@ -71,24 +71,29 @@ Une instance maison de couchDB, avec son interface graphique Fauxton, est dispon
 
 - index.js : Le point d'entrée du code. La procédure suit un schéma simple. On instancie les supers objects puis on lance la fonction askConfig() qui gère la surchage de la configuration. Ensuite on procède à un appel asynchrone en pyramide avec le login, puis la mise à jour du flag 'connected' en BDD, puis on fetch les infos utilisateurs et les messages pour enfin hydrater les buffers d'affichage.
 
-- askConfig.js : Une fonction simple pour demander à l'utisateur s'il souhaite surchargé la configuration par default contenu dans le dossier ./config/backend.js.
+- askConfig.js : Une fonction simple pour demander à utilisateur s'il souhaite surchargé la configuration par défaut contenu dans le dossier ./config/backend.js.
 
-- logs.js : objet super simple pour les logs. L'inspiration n'était pas au rendez-vous sur le data mining à logger
+- logs.js : objet super simple pour les logs. L'inspiration n'était pas au rendez-vous sur le data mining à logger.
 
 - display.js : Super objet pour la gestion de l'affichage via Blessed. Initialise les différents buffers et composant lié à l'affichage et aux inputs.
 
-- users.js & messages.js : Ces deux fichiers correspondent au coeur du programme avec la gestion via PouchDB de la synchronisation et des appels en BDD respectifs.
+- users.js & messages.js : Ces deux fichiers correspondent au cœur du programme avec la gestion via PouchDB de la synchronisation et des appels en BDD respectifs.
 
-Conclusion et feedback :
+# Conclusion et feedback :
 
 Le codage d'un chat en ligne de commande en nodeJS, malgré l'apparente simplicité c'est montré plutôt challengeant. Néanmoins je suis confiant sur le choix des technos. Je recommande vivement l'utilisation de CouchDB et PouchDB pour la gestion du Backend. En terme de temps,
-j'ai consacré 3-4 heures par jours du mardi au vendredi puis une nocturne le dimanche avec un ration 60-40 entre veille et code. L'affichage notamment a été re-factorisé plusieurs fois pour finalement partir sur Blessed pour un rendu fonctionnel.
+j'ai consacré 3-4 heures par jours du mardi au vendredi puis une nocturne le dimanche avec un ratio 60-40 entre veille et code. L'affichage notamment a été re-factorisé plusieurs fois pour finalement retenir la bibliothèque Blessed pour un rendu fonctionnel.
 
-L'énoncé étant plutôt ouvert, j'espère avoir fournies les fonctionnalités demandées bien que certains points était sujet à interprétation notamment l'observabilité et les logs.
+L'énoncé étant plutôt ouvert, j'espère avoir fournies les fonctionnalités demandées bien que certains points était sujet à interprétation notamment l'observabilité et les logs. La gestion du temps fut je pense le vrai challenge de cet exercice. 
 
-Dans l'attente de chatter prochainement avec vous. 
+Comme disait Montesquieu :
+_Le mieux est le mortel ennemi du bien._
 
-Bien cordialement. 
+Je pense sincèrement avoir fait de mon mieux dans le temps imparti et j'espère que le résultat est bien (bon) et qu'il me permettra de continuer l'aventure avec Centreon.  
+
+Dans l'attente de chatter prochainement avec vous...
+
+Un grand merci pour votre lecture de ce wiki. :+1: 
 
 
 
